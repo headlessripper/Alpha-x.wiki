@@ -4,7 +4,7 @@ Welcome to the Alpha-X Wiki, the official documentation and guide for your intel
 Introduction
 Alpha-X (Another Learning Powered Human Aid) is a sophisticated AI assistant that enhances productivity by automating tasks, answering queries, and providing intelligent assistance tailored to the needs of Windows users. With its real-time support, adaptive learning, and seamless integration with your system, Alpha-X offers an intelligent approach to managing your daily computing tasks.
 
-Table of Contents
+## Table of Contents
 * [Installation Instructions](https://github.com/headlessripper/Alpha-x/wiki/_new#installation-instructions)
 * [Features & Capabilities](https://github.com/headlessripper/Alpha-x/wiki/_new#features--capabilities)
 * [Getting Started](https://github.com/headlessripper/Alpha-x/wiki/_new#getting-started)
@@ -22,10 +22,13 @@ Before you install Alpha-X, make sure your system meets the following minimum re
 * CPU: Intel i5 or higher
 * RAM: 4 GB minimum (8 GB recommended)
 * Storage: 500 MB of free space
-* Step-by-Step Installation Guide
-* Download Alpha-X
-* Download the latest release from the official GitHub repository:
-* [Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
+
+***
+
+Step-by-Step Installation Guide
+Download Alpha-X
+Download the latest release from the official GitHub repository:
+[Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
 
 Install Dependencies
 Alpha-X requires certain dependencies to run smoothly:
