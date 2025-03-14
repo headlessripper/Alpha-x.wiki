@@ -39,7 +39,9 @@ Once installed, you can launch Alpha-X from the Start Menu or by using the voice
 You may need to grant certain permissions for voice recognition and system access depending on your system settings.
 
 ***
-Steps to Install Alpha-X via Command Line:
+# Steps to Install Alpha-X via Command Line:
+***
+
 Download the Installer: Use curl or PowerShell to download the installer.
 
 Using curl: Open the Command Prompt (CMD) or PowerShell, and run the following command:
