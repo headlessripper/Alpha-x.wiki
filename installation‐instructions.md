@@ -37,3 +37,37 @@ Launching Alpha-X:
 
 Once installed, you can launch Alpha-X from the Start Menu or by using the voice assistant command if you’ve configured it.
 You may need to grant certain permissions for voice recognition and system access depending on your system settings.
+
+***
+Steps to Install Alpha-X via Command Line:
+Download the Installer: Use curl or PowerShell to download the installer.
+
+Using curl: Open the Command Prompt (CMD) or PowerShell, and run the following command:
+`curl -L -o Alpha-X.Setup.exe https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe
+`
+
+***
+
+Using PowerShell (Alternative Method): If you prefer PowerShell, use the Invoke-WebRequest command to download the installer:
+`Invoke-WebRequest -Uri "https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe" -OutFile "Alpha-X.Setup.exe"
+`
+
+***
+Run the Installer: Once the setup file is downloaded, you can run the installer silently with command-line arguments. In the same command prompt or PowerShell window, execute:
+
+In Command Prompt:
+`Alpha-X.Setup.exe /S
+`
+
+***
+In PowerShell:
+`Start-Process "Alpha-X.Setup.exe" -ArgumentList "/S" -Wait
+`The /S flag tells the installer to run silently (no user interaction needed during installation).
+
+***
+Wait for the Installation to Complete: The installer will run in the background. Once the installation is complete, Alpha-X will be installed on your system.
+
+***
+Launch Alpha-X: You can launch Alpha-X either from the Start Menu or using the following command to open it via the command line:
+`start Alpha-X
+`
