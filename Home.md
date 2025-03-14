@@ -14,6 +14,8 @@ Alpha-X (Another Learning Powered Human Aid) is a sophisticated AI assistant tha
 * [FAQ](https://github.com/headlessripper/Alpha-x/wiki/_new#faq)
 * [Changelog](https://github.com/headlessripper/Alpha-x/wiki/_new#changelog)
 * [Support](https://github.com/headlessripper/Alpha-x/wiki/_new#support)
+***
+
 Installation Instructions
 System Requirements
 Before you install Alpha-X, make sure your system meets the following minimum requirements:
@@ -28,12 +30,12 @@ Before you install Alpha-X, make sure your system meets the following minimum re
 Step-by-Step Installation Guide
 Download Alpha-X
 Download the latest release from the official GitHub repository:
-[Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
+* [Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
 
 Install Dependencies
 Alpha-X requires certain dependencies to run smoothly:
 
-[Mount_Utils](https://github.com/headlessripper/Mount_Utils/releases/download/0.0.0.0.0/Mount_Utils.7z)
+* [Mount_Utils](https://github.com/headlessripper/Mount_Utils/releases/download/0.0.0.0.0/Mount_Utils.7z)
 Download and install it following the provided instructions.
 
 Run the Setup
@@ -42,25 +44,30 @@ Once the installation package is downloaded, run the Alpha-X.Setup.exe file and 
 Post-Installation Setup
 After installation, you may need to restart your computer to finalize certain configurations.
 
-Features & Capabilities
-Alpha-X comes packed with powerful features designed to optimize your productivity and simplify your workflow:
+***
 
-Smart Task Automation
-Alpha-X automates repetitive tasks, such as file organization, system optimizations, and custom workflows, saving you time and effort.
 
-Real-Time Chat & Voice Assistance
-Get real-time answers to your queries either through text or voice. Simply type or speak your question, and Alpha-X will provide an instant response.
+## Features & Capabilities
+* Alpha-X comes packed with powerful features designed to optimize your productivity and simplify your workflow:
 
-Adaptive Learning
-Alpha-X continuously learns from your interactions and adapts to your preferences, improving its responses and overall performance over time.
+## Smart Task Automation
+* Alpha-X automates repetitive tasks, such as file organization, system optimizations, and custom workflows, saving you time and effort.
 
-System Navigation & Control
-Navigate your Windows environment effortlessly. Alpha-X can open files, launch applications, and even execute system commands based on voice or text input.
+## Real-Time Chat & Voice Assistance
+* Get real-time answers to your queries either through text or voice. Simply type or speak your question, and Alpha-X will provide an instant response.
 
-Security Monitoring
-Keep track of potential security vulnerabilities, updates, and patches. Alpha-X offers recommendations for securing your system and enhancing privacy.
+## Adaptive Learning
+* Alpha-X continuously learns from your interactions and adapts to your preferences, improving its responses and overall performance over time.
 
-Getting Started
+## System Navigation & Control
+* Navigate your Windows environment effortlessly. Alpha-X can open files, launch applications, and even execute system commands based on voice or text input.
+
+## Security Monitoring
+* Keep track of potential security vulnerabilities, updates, and patches. Alpha-X offers recommendations for securing your system and enhancing privacy.
+
+***
+
+# Getting Started
 To get started with Alpha-X, follow these steps:
 
 Launch the Application
@@ -69,13 +76,15 @@ After installation, launch Alpha-X either from the Start menu or through voice c
 Interact with Alpha-X
 Use text or voice commands to interact with the assistant. Example commands:
 
-"Open Notepad"
-"Check CPU usage"
-"Schedule a task for 5 PM"
-Customize Preferences
-Access the settings to configure Alpha-X to your needs. Personalize voice settings, task automation preferences, and system optimization options.
+1. "Open Notepad"
+1. "Check CPU usage"
+1. "Schedule a task for 5 PM"
+1. Customize Preferences
+1. Access the settings to configure Alpha-X to your needs. Personalize voice settings, task automation preferences, and system optimization options.
 
-Usage Guide
+***
+
+# Usage Guide
 Voice Command Syntax
 You can communicate with Alpha-X using voice commands. Here are some examples:
 
