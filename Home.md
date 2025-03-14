@@ -18,14 +18,14 @@ Installation Instructions
 System Requirements
 Before you install Alpha-X, make sure your system meets the following minimum requirements:
 
-Operating System: Windows 10/11 (64-bit)
-CPU: Intel i5 or higher
-RAM: 4 GB minimum (8 GB recommended)
-Storage: 500 MB of free space
-Step-by-Step Installation Guide
-Download Alpha-X
-Download the latest release from the official GitHub repository:
-[Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
+* Operating System: Windows 10/11 (64-bit)
+* CPU: Intel i5 or higher
+* RAM: 4 GB minimum (8 GB recommended)
+* Storage: 500 MB of free space
+* Step-by-Step Installation Guide
+* Download Alpha-X
+* Download the latest release from the official GitHub repository:
+* [Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
 
 Install Dependencies
 Alpha-X requires certain dependencies to run smoothly:
