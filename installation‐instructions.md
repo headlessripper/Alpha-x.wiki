@@ -7,10 +7,11 @@
 
 ***
 
-## Step-by-Step Installation Guide:
+### Step-by-Step Installation Guide:
+
 ## Download Alpha-X:
 
-## Download the latest version of Alpha-X from the official GitHub release page.
+Download the latest version of Alpha-X from the official GitHub release page.
 * [Download Alpha-X Setup](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
 
 ***
