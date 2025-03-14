@@ -5,15 +5,15 @@ Introduction
 Alpha-X (Another Learning Powered Human Aid) is a sophisticated AI assistant that enhances productivity by automating tasks, answering queries, and providing intelligent assistance tailored to the needs of Windows users. With its real-time support, adaptive learning, and seamless integration with your system, Alpha-X offers an intelligent approach to managing your daily computing tasks.
 
 Table of Contents
-[Installation Instructions](https://github.com/headlessripper/Alpha-x/wiki/_new#installation-instructions)
-[Features & Capabilities](https://github.com/headlessripper/Alpha-x/wiki/_new#features--capabilities)
-[Getting Started](https://github.com/headlessripper/Alpha-x/wiki/_new#getting-started)
-[Usage Guide](https://github.com/headlessripper/Alpha-x/wiki/_new#usage-guide)
-[Troubleshooting](https://github.com/headlessripper/Alpha-x/wiki/_new#troubleshooting)
-[Contributing](https://github.com/headlessripper/Alpha-x/wiki/_new#contributing)
-[FAQ](https://github.com/headlessripper/Alpha-x/wiki/_new#faq)
-[Changelog](https://github.com/headlessripper/Alpha-x/wiki/_new#changelog)
-[Support](https://github.com/headlessripper/Alpha-x/wiki/_new#support)
+* [Installation Instructions](https://github.com/headlessripper/Alpha-x/wiki/_new#installation-instructions)
+* [Features & Capabilities](https://github.com/headlessripper/Alpha-x/wiki/_new#features--capabilities)
+* [Getting Started](https://github.com/headlessripper/Alpha-x/wiki/_new#getting-started)
+* [Usage Guide](https://github.com/headlessripper/Alpha-x/wiki/_new#usage-guide)
+* [Troubleshooting](https://github.com/headlessripper/Alpha-x/wiki/_new#troubleshooting)
+* [Contributing](https://github.com/headlessripper/Alpha-x/wiki/_new#contributing)
+* [FAQ](https://github.com/headlessripper/Alpha-x/wiki/_new#faq)
+* [Changelog](https://github.com/headlessripper/Alpha-x/wiki/_new#changelog)
+* [Support](https://github.com/headlessripper/Alpha-x/wiki/_new#support)
 Installation Instructions
 System Requirements
 Before you install Alpha-X, make sure your system meets the following minimum requirements:
