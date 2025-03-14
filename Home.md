@@ -88,61 +88,86 @@ Use text or voice commands to interact with the assistant. Example commands:
 Voice Command Syntax
 You can communicate with Alpha-X using voice commands. Here are some examples:
 
-"Open [Application Name]": Opens the specified application (e.g., "Open Chrome").
-"Run [Task]": Runs a predefined task (e.g., "Run Disk Cleanup").
-"Set a reminder for [Time/Task]": Sets a reminder for specific tasks.
-Task Automation
+***
+
+* "Open [Application Name]": Opens the specified application (e.g., "Open Chrome").
+* "Run [Task]": Runs a predefined task (e.g., "Run Disk Cleanup").
+* "Set a reminder for [Time/Task]": Sets a reminder for specific tasks.
+
+***
+
+# Task Automation
 You can set up recurring or one-time tasks with Alpha-X's automation feature. Here’s an example of creating a task:
 
-Open the Alpha-X dashboard.
-Choose "Automation" from the settings.
-Create a task with triggers like "on startup" or "every day at 3 PM."
-Select the task actions you want, such as launching applications or performing system optimizations.
-File Management
+* Open the Alpha-X dashboard.
+* Choose "Automation" from the settings.
+* Create a task with triggers like "on startup" or "every day at 3 PM."
+* Select the task actions you want, such as launching applications or performing system optimizations.
+
+***
+
+# File Management
 Alpha-X helps with organizing files:
 
-"Move file [filename] to [destination folder]."
-"Delete files older than [X] days."
-Troubleshooting
+* "Move file [filename] to [destination folder]."
+* "Delete files older than [X] days."
+
+***
+
+# Troubleshooting
 If you run into issues while using Alpha-X, here are a few common solutions:
 
-Alpha-X Is Not Responding
-Make sure your microphone is working properly if using voice commands.
-Restart Alpha-X by closing the application from Task Manager and reopening it.
-Task Automation Isn't Working
-Verify the automation triggers are set correctly (e.g., ensure the time/date is correct).
-Check the permissions to allow Alpha-X to access system resources.
-Dependency Issues
-If any dependencies fail to install, ensure you have the latest version of Mount_Utils or consult the troubleshooting guide for each dependency.
+## Alpha-X Is Not Responding
+1. Make sure your microphone is working properly if using voice commands.
+1. Restart Alpha-X by closing the application from Task Manager and reopening it.
 
-Contributing
+***
+
+## Task Automation Isn't Working
+1. Verify the automation triggers are set correctly (e.g., ensure the time/date is correct).
+1. Check the permissions to allow Alpha-X to access system resources.
+
+***
+
+# Dependency Issues
+* If any dependencies fail to install, ensure you have the latest version of Mount_Utils or consult the troubleshooting guide for each dependency.
+
+***
+
+# Contributing
 We welcome contributions to Alpha-X! If you want to contribute, here's how you can help:
 
-Fork the Repository
-Create a fork of the repository on GitHub.
+## Fork the Repository
+* Create a fork of the repository on GitHub.
 
-Clone the Repository
-Clone your forked repository to your local machine.
+## Clone the Repository
+* Clone your forked repository to your local machine.
 
-Submit a Pull Request
-Make your changes and submit a pull request with a description of what you've done.
+## Submit a Pull Request
+* Make your changes and submit a pull request with a description of what you've done.
 
-FAQ
-Q: Is Alpha-X compatible with older versions of Windows?
-A: Currently, Alpha-X supports Windows 10/11. Older versions may not have full compatibility.
+***
 
-Q: Can Alpha-X automate any task?
-A: Alpha-X can automate most tasks related to file management, system optimizations, and application launching. However, some custom tasks may require additional configuration.
+# FAQ
+* Q: Is Alpha-X compatible with older versions of Windows?
+* A: Currently, Alpha-X supports Windows 10/11. Older versions may not have full compatibility.
 
-Q: How does Alpha-X learn from my interactions?
-A: Alpha-X uses machine learning algorithms to track interactions, improve responses, and adapt to your preferences over time.
+* Q: Can Alpha-X automate any task?
+* A: Alpha-X can automate most tasks related to file management, system optimizations, and application launching. However, some custom tasks may require additional configuration.
+
+* Q: How does Alpha-X learn from my interactions?
+* A: Alpha-X uses machine learning algorithms to track interactions, improve responses, and adapt to your preferences over time.
+
+***
 
 [Changelog](https://github.com/headlessripper/Alpha-x/commits/v4.0)
 For a detailed list of updates and changes, visit our Changelog.
 
-Support
+***
+
+# Support
 If you need help or have any questions, please check out the following support channels:
 
-[GitHub Issues](https://github.com/headlessripper/Alpha-x/issues) - Report bugs or suggest features.
-Official Discord - Join the community for real-time support.
-[Official Website](https://alphaweb-omega.vercel.app/) - Learn more about Alpha-X.
+* [GitHub Issues](https://github.com/headlessripper/Alpha-x/issues) - Report bugs or suggest features.
+* Official Discord - Join the community for real-time support.
+* [Official Website](https://alphaweb-omega.vercel.app/) - Learn more about Alpha-X.
