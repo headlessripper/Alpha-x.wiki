@@ -1,0 +1,10 @@
+# Table of Contents
+> * [Installation Instructions](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#installation-instructions)
+> * [Features & Capabilities](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#features--capabilities)
+> * [Getting Started](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#getting-started)
+> * [Usage Guide](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#usage-guide)
+> * [Troubleshooting](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#troubleshooting)
+> * [Contributing](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#contributing)
+> * [FAQ](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#faq)
+> * [Changelog](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#changelog)
+> * [Support](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#support)
