@@ -5,6 +5,6 @@
 > * [Usage Guide](https://github.com/headlessripper/Alpha-x/wiki/usage%E2%80%90guide)
 > * [Troubleshooting](https://github.com/headlessripper/Alpha-x/wiki/troubleshooting)
 > * [Contributing](https://github.com/headlessripper/Alpha-x/wiki/contributing)
-> * [FAQ](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#faq)
+> * [FAQ](https://github.com/headlessripper/Alpha-x/wiki/FAQ)
 > * [Changelog](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#changelog)
 > * [Support](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#support)
