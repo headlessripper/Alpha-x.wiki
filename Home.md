@@ -14,20 +14,3 @@ Before you install Alpha-X, make sure your system meets the following minimum re
 * Storage: 500 MB of free space
 
 ***
-
-Step-by-Step Installation Guide
-Download Alpha-X
-Download the latest release from the official GitHub repository:
-* [Alpha-X Latest Release](https://github.com/headlessripper/Alpha-x/releases/download/v4.0/Alpha-X.Setup.exe)
-
-Install Dependencies
-Alpha-X requires certain dependencies to run smoothly:
-
-* [Mount_Utils](https://github.com/headlessripper/Mount_Utils/releases/download/0.0.0.0.0/Mount_Utils.7z)
-Download and install it following the provided instructions.
-
-Run the Setup
-Once the installation package is downloaded, run the Alpha-X.Setup.exe file and follow the on-screen instructions to complete the installation.
-
-Post-Installation Setup
-After installation, you may need to restart your computer to finalize certain configurations.
