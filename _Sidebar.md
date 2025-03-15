@@ -7,4 +7,4 @@
 > * [Contributing](https://github.com/headlessripper/Alpha-x/wiki/contributing)
 > * [FAQ](https://github.com/headlessripper/Alpha-x/wiki/FAQ)
 > * [Changelog](https://github.com/headlessripper/Alpha-x/wiki/changelog)
-> * [Support](https://github.com/headlessripper/Alpha-x/wiki/_new?wiki%5Bname%5D=_Sidebar#support)
+> * [Support](https://github.com/headlessripper/Alpha-x/wiki/support)
