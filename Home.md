@@ -34,13 +34,6 @@ After installation, you may need to restart your computer to finalize certain co
 
 ***
 
-***
-
-[Changelog](https://github.com/headlessripper/Alpha-x/commits/v4.0)
-For a detailed list of updates and changes, visit our Changelog.
-
-***
-
 # Support
 If you need help or have any questions, please check out the following support channels:
 
