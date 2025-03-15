@@ -10,7 +10,7 @@ Before you install Alpha-X, make sure your system meets the following minimum re
 
 * Operating System: Windows 10/11 (64-bit)
 * CPU: Intel i5 or higher
-* RAM: 4 GB minimum (8 GB recommended)
+* RAM: 8 GB minimum (16 GB recommended)
 * Storage: 500 MB of free space
 
 ***
